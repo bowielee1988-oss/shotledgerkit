@@ -1,6 +1,6 @@
 # ShotLedgerKit · 镜头交接校验
 
-[English](README.md) · **0.1.0-rc.1** · 私有预览 · [许可证待确认](LICENSING.md)
+[English](README.md) · **0.1.0** · [MIT 许可证](LICENSE) · [依赖说明](LICENSING.md)
 
 **接手一个剪辑目录，哪些镜头需要重审？** 例如，片尾字幕文件名没变，内容被替换了。用交接时留存的回执复核，工具会列出引用这份字幕的镜头。
 

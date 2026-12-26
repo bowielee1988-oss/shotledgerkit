@@ -1,6 +1,6 @@
 # Contributing
 
-This is a private preview. External contributions open after a license is approved.
+Contributions are welcome under the [MIT license](LICENSE).
 Use only original synthetic examples that can be redistributed.
 
 ## Reproduce locally
@@ -17,4 +17,4 @@ Follow [the security policy](SECURITY.md) for sensitive reports.
 
 ## 参与方式
 
-许可证确认前仅做私有预览。使用 `./ci.sh` 运行测试。反馈时请提供操作系统、Python 与工具版本、虚构清单、复现命令、实际结果和期望重审的镜头。修复先加回归测试，涉及命令或输出变动时同步更新中英文说明。
+欢迎按 [MIT 许可证](LICENSE) 贡献代码和原创合成示例。使用 `./ci.sh` 运行测试。反馈时请提供操作系统、Python 与工具版本、虚构清单、复现命令、实际结果和期望重审的镜头。修复先加回归测试，涉及命令或输出变动时同步更新中英文说明。

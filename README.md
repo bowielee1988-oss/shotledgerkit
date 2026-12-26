@@ -1,6 +1,6 @@
 # ShotLedgerKit
 
-[简体中文](README.zh-CN.md) · **0.1.0-rc.1** · Private preview · [License decision pending](LICENSING.md)
+[简体中文](README.zh-CN.md) · **0.1.0** · [MIT](LICENSE) · [Dependencies](LICENSING.md)
 
 **Which shots need another review after a handoff?** An editor receives a folder.
 The caption file still has the same name. Its bytes changed. ShotLedgerKit compares
