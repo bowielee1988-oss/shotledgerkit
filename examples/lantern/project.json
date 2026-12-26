@@ -1,0 +1,13 @@
+{
+  "format": 1,
+  "project": "lantern",
+  "assets": [
+    {"id": "copy", "version": "3", "path": "assets/script.md", "source": "original", "role": "script"},
+    {"id": "board", "version": "2", "path": "assets/纸灯.svg", "source": "drawn", "role": "storyboard"},
+    {"id": "caption", "version": "1", "path": "assets/end card.srt", "source": "original", "role": "subtitle"}
+  ],
+  "shots": [
+    {"id": "S010", "uses": ["copy@3", "board@2"]},
+    {"id": "S020", "uses": ["copy@3", "caption@1"]}
+  ]
+}

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360">
+  <title>Lantern in a rainy window</title>
+  <rect width="640" height="360" fill="#13293e"/>
+  <path stroke="#547187" stroke-width="4" d="M110 24l-38 76m129 18-31 62m364-144-57 114m-34 58-21 42M93 220l-28 56m515-39-40 80"/>
+  <path stroke="#e6b679" stroke-width="5" d="M320 0v112m0 131v54"/>
+  <ellipse cx="320" cy="178" rx="84" ry="80" fill="#febe60"/>
+  <path fill="none" stroke="#c76b3a" stroke-width="5" d="M254 132h132m-148 44h164m-136 60h108"/>
+  <path stroke="#512e29" stroke-width="15" d="M280 101h80m-80 154h80"/>
+</svg>
